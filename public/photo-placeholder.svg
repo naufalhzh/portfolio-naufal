@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400">
+      <stop offset="0%" stop-color="#02569b"/>
+      <stop offset="100%" stop-color="#54c5f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#111827"/>
+  <circle cx="200" cy="200" r="160" fill="url(#bg)" opacity="0.25"/>
+  <text x="200" y="225" text-anchor="middle" fill="#54c5f8" font-family="system-ui,sans-serif" font-size="96" font-weight="700">NH</text>
+  <text x="200" y="340" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="18">Ganti dengan foto kamu</text>
+</svg>
